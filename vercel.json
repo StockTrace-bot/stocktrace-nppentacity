@@ -1,0 +1,88 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/account-password",
+      "destination": "/api/router?__st_route=st1"
+    },
+    {
+      "source": "/api/drive-delete",
+      "destination": "/api/router?__st_route=st2"
+    },
+    {
+      "source": "/api/drive-upload",
+      "destination": "/api/router?__st_route=st3"
+    },
+    {
+      "source": "/api/evidence",
+      "destination": "/api/router?__st_route=st4"
+    },
+    {
+      "source": "/api/id-login",
+      "destination": "/api/router?__st_route=st5"
+    },
+    {
+      "source": "/api/integration-health",
+      "destination": "/api/router?__st_route=st6"
+    },
+    {
+      "source": "/api/public-config",
+      "destination": "/api/router?__st_route=st7"
+    },
+    {
+      "source": "/api/report-docx",
+      "destination": "/api/router?__st_route=st8"
+    },
+    {
+      "source": "/api/report-download",
+      "destination": "/api/router?__st_route=st9"
+    },
+    {
+      "source": "/api/sheets-sync",
+      "destination": "/api/router?__st_route=st10"
+    },
+    {
+      "source": "/api/upload",
+      "destination": "/api/router?__st_route=st11"
+    },
+    {
+      "source": "/login.html",
+      "destination": "/api/router?__st_route=st12"
+    },
+    {
+      "source": "/about.html",
+      "destination": "/api/router?__st_route=st13"
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/api/router?__st_route=st14"
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/api/router?__st_route=st15"
+    },
+    {
+      "source": "/assets/style.css",
+      "destination": "/api/router?__st_route=st16"
+    },
+    {
+      "source": "/assets/app-bundle.js",
+      "destination": "/api/router?__st_route=st17"
+    },
+    {
+      "source": "/assets/public.css",
+      "destination": "/api/router?__st_route=st18"
+    },
+    {
+      "source": "/assets/pages/about.html",
+      "destination": "/api/router?__st_route=st19"
+    },
+    {
+      "source": "/assets/pages/privacy.html",
+      "destination": "/api/router?__st_route=st20"
+    },
+    {
+      "source": "/assets/pages/terms.html",
+      "destination": "/api/router?__st_route=st21"
+    }
+  ]
+}

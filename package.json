@@ -1,0 +1,14 @@
+{
+  "name": "stocktrace-backend",
+  "version": "4.2.1",
+  "dependencies": {
+    "formidable": "^3.5.1",
+    "googleapis": "^128.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --check api/router.mjs && node --input-type=module -e \"import {selfTest} from './api/router.mjs'; await selfTest()\""
+  }
+}
